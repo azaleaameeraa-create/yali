@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>StreamFlix</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f0f0f;
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background: black;
+    }
+
+    header h1 {
+      color: red;
+    }
+
+    .hero {
+      height: 80vh;
+      background: url('https://images.unsplash.com/photo-1524985069026-dd778a71c7b4') center/cover;
+      display: flex;
+      align-items: center;
+      padding: 50px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      background: red;
+      border: none;
+      color: white;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .movies {
+      padding: 20px;
+    }
+
+    .movie-list {
+      display: flex;
+      gap: 15px;
+      overflow-x: auto;
+    }
+
+    .movie {
+      min-width: 200px;
+    }
+
+    .movie img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    video {
+      width: 100%;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>StreamFlix</h1>
+  <p>Home | Movies | Series</p>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Nonton Film Favoritmu 🎬</h2>
+    <p>Streaming film & series terbaik tanpa ribet</p>
+    <button class="btn" onclick="playVideo()">Play Now</button>
+  </div>
+</section>
+
+<section class="movies">
+  <h2>Popular Movies</h2>
+  <div class="movie-list">
+    <div class="movie">
+      <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1">
+      <p>Movie 1</p>
+    </div>
+    <div class="movie">
+      <img src="https://images.unsplash.com/photo-1517602302552-471fe67acf66">
+      <p>Movie 2</p>
+    </div>
+    <div class="movie">
+      <img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae">
+      <p>Movie 3</p>
+    </div>
+  </div>
+
+  <video id="videoPlayer" controls>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+  </video>
+</section>
+
+<script>
+  function playVideo() {
+    const video = document.getElementById("videoPlayer");
+    video.scrollIntoView({ behavior: "smooth" });
+    video.play();
+  }
+</script>
+
+</body>
+</html>
